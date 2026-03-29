@@ -1,0 +1,21 @@
+{
+  "name": "standardpowers",
+  "description": "The Standard architecture skills for Claude Code: end-to-end C#/.NET/Blazor development with tri-nature decomposition, TDD, entity-first design, and dual-reviewer quality gates",
+  "version": "1.0.0",
+  "author": {
+    "name": "Simon"
+  },
+  "license": "MIT",
+  "keywords": [
+    "the-standard",
+    "csharp",
+    "dotnet",
+    "blazor",
+    "tdd",
+    "architecture",
+    "entity-first",
+    "brokers",
+    "services",
+    "exposers"
+  ]
+}
